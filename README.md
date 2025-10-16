@@ -1,4 +1,3 @@
-
 HomeAid is a simple Clarity smart-contract system for direct-to-citizen housing subsidy payouts. It uses two independent contracts with no cross-contract calls or trait usage.
 
 Contracts
